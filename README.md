@@ -1,36 +1,16 @@
-## Hi there , I'm Hammad Ali!
+# Hammad Ali
+**AI Software Engineer, remote.** I build and ship LLM agents, RAG systems, voice bots and workflow automations, backed by 3+ years of production backend and full-stack engineering.
 
-**I'm interested in...**
+## What I build
+- **LLM agents:** tool calling, multi-step workflows, guardrails, conversation state (Python/FastAPI, OpenAI/Claude/Ollama)
+- **RAG pipelines:** ingestion, chunking, embeddings, vector search (LlamaIndex, LangChain, Chroma/Pinecone/pgvector)
+- **Voice AI:** Twilio telephony, speech-to-text, LLM, text-to-speech
+- **Automations:** n8n, webhooks, CRM and API integrations
+- **Evals and safety:** golden sets, prompt-injection tests, cost and latency tracking
+- **Full-stack products:** React/TypeScript and Next.js frontends, Node.js and .NET backends
 
-* Building scalable and robust software solutions.
-* Exploring new technologies and frameworks.
-* Collaborating with passionate developers.
-
-**Always learning...**
-
-* Always seeking to expand my knowledge in the ever-evolving tech landscape.
-
-**I'm looking to collaborate on...**
-
-* Open-source projects that pique my interest.
-* Interesting and challenging software development projects.
-
-**Expertise**
-
-I'm a detail-oriented Software Engineer with proficiency in:
-
-* **Backend:** .Net, Java
-* **Frontend:** React, JavaScript
-*  **Mobile:** .Net Maui, Android(Java)
-* **Desktop:** WPF, .Net Maui
-* **Databases:** MSSQL, PostgresSQL, MySQL
-
-**Skills**
-
-* Skilled in front-end, back-end, and mobile app, desktop development.
-* Experience with design patterns, clean architecture, microservices Docker, AWS, and message brokers.
-* Passionate about translating business requirements into elegant technical solutions.
-
-**These repositories**
-
-Theses repositories serves as a showcase of my work. Feel free to explore and reach out if you have any questions!
+## Stack
+- **AI:** OpenAI/Claude APIs, LlamaIndex, LangChain, Ollama, Chroma, Pinecone
+- **Backend:** Python (FastAPI), Node.js, TypeScript, C#/.NET, Postgres, Redis, RabbitMQ
+- **Frontend:** React, TypeScript, Next.js
+- **Infra:** Docker, Kubernetes, AWS, Cloudflare, CI/CD
