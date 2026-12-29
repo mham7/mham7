@@ -35,7 +35,7 @@ Security and scale are part of the design from the start. 3+ years of engineerin
 - **Security:** authentication, input validation, tenant isolation, OWASP-aligned coding
 - **Production:** Docker, Kubernetes, CI/CD, log analysis and live debugging
 
-## 💼 Products I've built
+## 💼 Products I've built and worked on
 
 | Product | What it is |
 |---|---|
@@ -43,6 +43,9 @@ Security and scale are part of the design from the start. 3+ years of engineerin
 | [**Aura Phish**](https://auraphish.co.uk) | Phishing simulation SaaS with Microsoft 365 and Google Workspace sending, tracking, reports and gamification |
 | **AI Course Generator** | Turns topics into multilingual SCORM courses with images and video |
 | **SolvBot** | AI assistant for querying insolvency case data, built with FastAPI, OpenAI and pgvector |
+| **Solv8** | Enterprise-level insolvency software |
+| [**Now Mobile**](https://nowmobile.co.uk) | UK mobile service platform |
+| [**Talk Home Mobile**](https://mobile.talk-home.com) | UK mobile service platform |
 
 ## 🧪 AI projects
 
