@@ -19,11 +19,6 @@ I build LLM agents, RAG systems, voice bots and workflow automations, backed by 
 - **[RAG Eval Kit](https://github.com/mham7/RagEvalkit):** retrieval metrics, LLM judging and red-team tests on a 30-question golden set
 - **Agent Swarm Marketing:** parallel agents on local models, with critic agents and human approval
 
-## In production
-
-- **[Aura LMS](https://auralms.co.uk):** multi-tenant learning platform built on microservices
-- **[Aura Phish](https://auraphish.co.uk):** phishing simulation SaaS
-
 ## Stack
 
 **AI:** OpenAI and Claude APIs, LlamaIndex, LangChain, Ollama, Chroma, Pinecone, pgvector
