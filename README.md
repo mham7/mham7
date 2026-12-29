@@ -13,11 +13,6 @@ I build LLM agents, RAG systems, voice bots and workflow automations, backed by 
 - **Evals and safety:** golden sets, prompt-injection tests, cost and latency tracking
 - **Full-stack products:** React and Next.js frontends, Node.js and .NET backends
 
-## Featured projects
-
-- **[Voice Receptionist](https://github.com/mham7/voice-receptionist):** a Twilio phone agent where code, not the model, decides availability, with human handoff
-- **[RAG Eval Kit](https://github.com/mham7/RagEvalkit):** retrieval metrics, LLM judging and red-team tests on a 30-question golden set
-- **Agent Swarm Marketing:** parallel agents on local models, with critic agents and human approval
 
 ## Stack
 
